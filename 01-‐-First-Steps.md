@@ -4,7 +4,7 @@
 >node -v
 
 03. Install Angular CLI
->npm install -g @angular/cli
+>npm install -g @angular/cli@17
 
 04. Test Angular
 >ng version
