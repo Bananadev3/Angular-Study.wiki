@@ -2,11 +2,12 @@
 >app-routing.module.ts
 
 02. Add Components in the Routers 
-
-`const routes: Routes = [
+```
+const routes: Routes = [
   {path: 'name', component: NamesComponent},
   {path: 'name2', component: Names2Component}
-];`
+];
+```
 
 03. Add RouterLink to Navbar
 ```
