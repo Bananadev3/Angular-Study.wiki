@@ -1,0 +1,16 @@
+01. Open in an Angular Project
+>app-routing.module.ts
+
+02. Add Components in the Routers 
+>const routes: Routes = [
+  {path: 'name', component: NamesComponent}
+];
+
+03. Add RouterLink to Navbar
+<div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav">
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" routerLink="name">Name</a>
+        </li>
+    </ul>
+</div>
