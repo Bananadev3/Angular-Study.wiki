@@ -2,7 +2,7 @@
 >app.modules.ts
 
 02. Add to Imports
-```typescript
+```
 imports: [
     BrowserModule,
     AppRoutingModule,
