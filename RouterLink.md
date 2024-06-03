@@ -2,11 +2,14 @@
 >app-routing.module.ts
 
 02. Add Components in the Routers 
->const routes: Routes = [
-  {path: 'name', component: NamesComponent}
-];
+
+`const routes: Routes = [
+  {path: 'name', component: NamesComponent},
+  {path: 'name2', component: Names2Component}
+];`
 
 03. Add RouterLink to Navbar
+```
 <div class="collapse navbar-collapse" id="navbarNav">
     <ul class="navbar-nav">
         <li class="nav-item">
@@ -14,3 +17,4 @@
         </li>
     </ul>
 </div>
+```
