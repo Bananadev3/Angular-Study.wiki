@@ -12,7 +12,7 @@ imports: [
 ```
 
 03. Example
-```
+```typescript
 export class NameComponent implements OnInit {
   names: Name[] = [];
   nameFormGroup: FormGroup;
