@@ -1,16 +1,13 @@
 01. Create a new File
->course.ts
+>name.ts
 
 02. Type in
->export interface nameinterface {}
+>export interface Name {}
 
 03. Exemplo
 ```
-export interface Course {
+export interface Name {
   id: number;
   name: string;
-  workload: number;
-  active: boolean;
-  image: string;
 }
 ```
