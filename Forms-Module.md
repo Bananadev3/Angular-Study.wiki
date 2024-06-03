@@ -2,7 +2,7 @@
 >app.modules.ts
 
 02. Add to Imports
-```
+```html
 imports: [
     BrowserModule,
     AppRoutingModule,
@@ -12,6 +12,6 @@ imports: [
 ```
 
 03. Example
-```
+```html
 <input type="number" [(ngModel)]="num2" name="number2" placeholder="Second Number" />
 ```
