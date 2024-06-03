@@ -5,7 +5,7 @@
 >export interface Name {}
 
 03. Exemplo
-```
+```typescript
 export interface Name {
   id: number;
   name: string;
