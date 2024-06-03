@@ -12,3 +12,18 @@ imports: [
 ```
 
 03. Example
+```
+export class NameComponent implements OnInit {
+  names: Name[] = [];
+  nameFormGroup: FormGroup;
+
+  constructor(
+    private formBuilder: FormBuilder,
+    private nameservice: NameService
+  ) {
+    this.nameFormGroup = formBuilder.group({
+      id: [''],
+      name: ['', [Validators.minLength(3), Validators.required]],
+    });
+  }
+```
