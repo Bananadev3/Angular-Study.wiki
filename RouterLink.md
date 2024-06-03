@@ -4,7 +4,7 @@
 02. Add Components in the Routers 
 ```
 const routes: Routes = [
-  {path: 'name', component: NamesComponent},
+  {path: **'name'**, component: NamesComponent},
   {path: 'name2', component: Names2Component}
 ];
 ```
@@ -14,7 +14,7 @@ const routes: Routes = [
 <div class="collapse navbar-collapse" id="navbarNav">
     <ul class="navbar-nav">
         <li class="nav-item">
-            <a class="nav-link active" aria-current="page" routerLink="name">Name</a>
+            <a class="nav-link active" aria-current="page" **routerLink="name"**>Name</a>
         </li>
     </ul>
 </div>
