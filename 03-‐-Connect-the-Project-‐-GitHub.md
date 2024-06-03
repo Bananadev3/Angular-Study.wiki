@@ -9,6 +9,7 @@
 
 04. Commit
 >git add .
+
 >git commit -m "YOUR COMMIT"
 
 05. Push commit
