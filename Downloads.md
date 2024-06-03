@@ -19,6 +19,7 @@ ng add @ng-bootstrap/ng-bootstrap
 01. To dowload Bootstrap-Icons
 >At the terminal
 ```
+npm i bootstrap-icons --save
 ```
 
 02. Add to angular.json
