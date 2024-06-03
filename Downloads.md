@@ -22,8 +22,13 @@ ng add @ng-bootstrap/ng-bootstrap
 npm i bootstrap-icons --save
 ```
 
-02. Add to angular.json
->"node_modules/bootstrap-icons/font/bootstrap-icons.css"
+02. Open in an Angular Project
+>angular.json
+
+03. Add the BootstrapIcons Styles
+```json
+"node_modules/bootstrap-icons/font/bootstrap-icons.css"
+```
 ```json
 "styles": [
   "node_modules/bootstrap/dist/css/bootstrap.min.css",
