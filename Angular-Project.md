@@ -13,21 +13,6 @@ imports: [
   ],
 ```
 
-# Reactive Forms Module
-01. Open in an Angular Project
->app.modules.ts
-
-03. Add to Imports
->ReactiveFormsModule
-```TypeScript
-imports: [
-    BrowserModule,
-    AppRoutingModule,
-    NgbModule,
-    ReactiveFormsModule
-  ],
-```
-
 # Interface
 01. Create a new File
 >name.ts
