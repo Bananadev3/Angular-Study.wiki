@@ -1,3 +1,5 @@
+# ReactiveFormsModule
+
 01. Open in an Angular Project
 >app.modules.ts
 
@@ -32,7 +34,9 @@ imports: [
 
 # How To Use HttpClientModule
 
-01. open your Service
+01. Open your Service
 >name.service.ts
 
-02. into service make ESTA COISA
+02. Into service make [Service](https://github.com/Bananadev3/Angular-Study/wiki/Service)
+
+03. Implement the functions [Functions]()
