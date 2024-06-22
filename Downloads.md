@@ -5,6 +5,12 @@
 npm install -g json-server@0.17.4
 ```
 
+02. To Create or Use a server
+>At the terminal
+```
+json-server filename.json
+```
+
 
 # NgBootstrap
 01. To download NgBootstrap
